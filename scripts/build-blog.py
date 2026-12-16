@@ -312,7 +312,7 @@ def page(post):
     </footer>
   </main>
 </div>
-<script src="/site-ux.js?v=4" defer></script>
+<script src="/site-ux.js?v=6" defer></script>
 </body>
 </html>
 """
@@ -393,7 +393,7 @@ def index_page():
     </footer>
   </main>
 </div>
-<script src="/site-ux.js?v=4" defer></script>
+<script src="/site-ux.js?v=6" defer></script>
 </body>
 </html>
 """
