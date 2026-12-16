@@ -132,7 +132,7 @@ function pageBody(p) {
     <h1>${esc(p.h1)}</h1>
     <p class="aa-lede">${esc(p.lede)}</p>
     <p class="aa-cta">
-      <a class="aa-btn" href="https://wa.me/971582045242" rel="nofollow">WhatsApp ${esc(biz.phoneDisplay)}</a>
+      <a class="aa-btn" href="https://wa.me/971503710733" rel="nofollow">WhatsApp ${esc(biz.phoneDisplay)}</a>
       <a class="aa-btn aa-btn-2" href="/#quote">Build a quote</a>
     </p>
   </header>
@@ -311,7 +311,7 @@ ${assetTags.map((t) => t).join("\n")}
       <li><a href="/private-label-clothing-uae/">Private label clothing</a></li>
       <li><a href="/contact/">Request a callback</a></li>
     </ul>
-    <p><a href="/">← Back to Allegiant Attire</a> · <a href="tel:+971582045242">+971 58 204 5242</a></p>
+    <p><a href="/">← Back to Allegiant Attire</a> · <a href="tel:+971503710733">+971 50 371 0733</a></p>
   </main>
 </div>
 </body>
