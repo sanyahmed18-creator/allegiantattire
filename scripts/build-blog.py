@@ -45,6 +45,14 @@ SLUG = {
     "bulk": "choosing-a-bulk-t-shirt-printer-in-the-uae",
 }
 
+# Relevant services help readers move from a guide to an appropriate product page.
+SERVICE_LINKS = {
+    "dtf": [("/dtf-printing-dubai/", "DTF printing in Dubai and the UAE"), ("/screen-printing-dubai/", "Screen printing services")],
+    "hoodie": [("/custom-hoodies-dubai/", "Custom hoodies in Dubai and the UAE")],
+    "design": [("/custom-hoodies-dubai/", "Custom hoodies in Dubai and the UAE"), ("/embroidery-services-dubai/", "Embroidery services")],
+    "bulk": [("/custom-t-shirts-dubai/", "Custom T-shirts in Dubai and the UAE"), ("/dtf-printing-dubai/", "DTF printing services")],
+}
+
 # SEO titles / descriptions for each post (<=60 / <=155 chars)
 META = {
     "dtf": ("DTF Printing in Dubai — Same-Day, No Minimum",
@@ -213,6 +221,9 @@ def page(post):
     related = "\n".join(
         f'    <li><a href="/blog/{SLUG[o["id"]]}/">{esc(o["title"])}</a></li>' for o in others)
 
+    services = "\n".join(
+        f'    <li><a href="{esc(url)}">{esc(label)}</a></li>' for url, label in SERVICE_LINKS[post["id"]])
+
     return f"""<!doctype html>
 <html lang="en-AE">
 <head>
@@ -275,6 +286,13 @@ def page(post):
     <section class="aa-faq">
       <h2>Frequently asked questions</h2>
 {faq_html}
+    </section>
+
+    <section class="aa-related">
+      <h2>Related services</h2>
+      <ul>
+{services}
+      </ul>
     </section>
 
     <section class="aa-related">

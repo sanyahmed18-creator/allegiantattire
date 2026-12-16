@@ -91,6 +91,13 @@ window.__AA_PRERENDERED__ = true;
 })();
 </script>`;
 
+// Keep useful guide links when service pages are regenerated.
+const serviceGuides = {
+  "custom-t-shirts-dubai": [["/blog/choosing-a-bulk-t-shirt-printer-in-the-uae/", "How to choose a bulk T-shirt printer"]],
+  "dtf-printing-dubai": [["/blog/dtf-printing-in-dubai/", "DTF printing guide: methods and sample checks"]],
+  "custom-hoodies-dubai": [["/blog/how-to-select-the-perfect-customized-hoodie/", "How to choose a custom hoodie"], ["/blog/how-to-design-custom-hoodies-for-business-or-event/", "How to design hoodies for business or events"]],
+};
+
 function pageBody(p) {
   const crumbs = p.slug.startsWith("blog/")
     ? [["Home", "/"], ["Guides", "/blog/"], [p.h1, null]]
@@ -142,6 +149,7 @@ function pageBody(p) {
   ${table}
   ${sections}
   ${faq ? `<section class="aa-faq"><h2>Frequently asked questions</h2>${faq}</section>` : ""}
+  ${serviceGuides[p.slug] ? `<nav class="aa-related" aria-label="Related guides"><h2>Related guides</h2><ul>${serviceGuides[p.slug].map(([url, label]) => `<li><a href="${esc(url)}">${esc(label)}</a></li>`).join("")}</ul></nav>` : ""}
   <footer class="aa-pagefoot">
     <h2>Talk to the factory</h2>
     <p>${esc(biz.streetAddress)}, ${esc(biz.locality)}, UAE · ${esc(biz.hours)}</p>
