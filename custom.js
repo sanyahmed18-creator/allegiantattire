@@ -284,7 +284,7 @@
   }
 
   // ---- Cart: direct WhatsApp order instead of checkout ----
-  var WA_NUMBER = "971582045242";
+  var WA_NUMBER = "971503710733";
   function buildWaOrder() {
     var lines = ["Hello Allegiant Attire! I want to order:"];
     var items = document.querySelectorAll('[data-source-loc="src/App.tsx:930:18"]');

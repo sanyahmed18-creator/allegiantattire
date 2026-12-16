@@ -31,7 +31,7 @@
   var ORDER_FORM_LOC = "src/App.tsx:1021:12";
   var NEWSLETTER_FORM_LOC = "src/App.tsx:833:10";
   var CONTACT_EMAIL = "info@allegiantattire.store";
-  var CONTACT_PHONE = "+971582045242";
+  var CONTACT_PHONE = "971503710733";
   var MENU_WAS_OPEN = false;
   var observer = null;
   var queued = false;

@@ -30,10 +30,10 @@ INDEX_UPDATED = "2026-10-06"
 BIZ = {
     "name": "Allegiant Attire",
     "url": "https://allegiantattire.store/",
-    "phone": "+971582045242",
-    "phoneDisplay": "+971 58 204 5242",
+    "phone": "+971503710733",
+    "phoneDisplay": "+971 50 371 0733",
     "email": "info@allegiantattire.store",
-    "whatsapp": "https://wa.me/971582045242",
+    "whatsapp": "https://wa.me/971503710733",
     "address": "New Industrial Area 2, Ajman, UAE",
     "hours": "Mon–Sat 9:00–19:00",
 }

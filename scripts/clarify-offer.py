@@ -6,7 +6,7 @@ p = root / 'assets/index-CAFUB5Vv.js'
 s = p.read_text()
 s = s.replace('children:["YOUR ONE-STOP",r.jsx("br",{"data-source-loc":"src/App.tsx:218:29"}),"PARTNER FOR ",r.jsx("span",{className:V("px-3 border-2 inline-block mt-1",Ct,rt),"data-source-loc":"src/App.tsx:219:28",children:"CUSTOM"}),r.jsx("br",{"data-source-loc":"src/App.tsx:219:117"}),"CLOTHING IN UAE"]', 'children:["Custom T-Shirts & Uniforms,",r.jsx("br",{}),"Made in Ajman"]')
 s = s.replace("Blank & custom apparel — men's, women's, kids, uniforms, caps & branding. Cut, stitched & printed under one roof. Urgent event in hours? Our in-house DTF facility prints while others quote.", 'Branded apparel for businesses, schools, events and clothing brands across the UAE. In-house DTF, embroidery, sublimation and bulk production. Send your logo, quantity and deadline for a clear quote and digital mockup. DTF printing from 1 piece. Garment minimums vary by product.')
-s = s.replace('href:"#categories",className:V("inline-flex items-center gap-2 px-7', 'href:"https://wa.me/971582045242?text=Hello%2C%20I%20would%20like%20a%20quote.%20Logo%3A%20%20Quantity%3A%20%20Deadline%3A",className:V("inline-flex items-center gap-2 px-7',1)
+s = s.replace('href:"#categories",className:V("inline-flex items-center gap-2 px-7', 'href:"https://wa.me/971503710733?text=Hello%2C%20I%20would%20like%20a%20quote.%20Logo%3A%20%20Quantity%3A%20%20Deadline%3A",className:V("inline-flex items-center gap-2 px-7',1)
 s = s.replace('"Shop blanks "','"Get a WhatsApp Quote "',1)
 s = s.replace('href:"#quote",className:V("inline-flex items-center gap-2 px-7','href:"#categories",className:V("inline-flex items-center gap-2 px-7',1)
 s = s.replace('"Build a quote "','"See Products & Prices "',1)
